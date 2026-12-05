@@ -18,7 +18,7 @@ MCP（Model Context Protocol）相關的教學大多是英文或簡體中文。�
 |----|------|------|
 | 01 | [什麼是 MCP：一頁看懂](docs/01-what-is-mcp.md) | 已完成 |
 | 02 | [用 Cloudflare Workers 架一個最小 MCP 伺服器](docs/02-minimal-mcp-server.md) | 主要流程已驗證（本機、部署、連到 Claude） |
-| 03 | 把 MCP 連接器加到 Claude | 規劃中 |
+| 03 | [把 MCP 連接器加到 Claude](docs/03-add-to-claude.md) | 草稿（手機 App 流程已實測） |
 | 04 | n8n 搭配 Claude 的自動化範例 | 規劃中 |
 | 05 | 連接器的權限與金鑰安全 | 規劃中 |
 
@@ -26,7 +26,7 @@ MCP（Model Context Protocol）相關的教學大多是英文或簡體中文。�
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/finrod-chen/mcp-agent-guide-zh-tw/tree/main/examples/ch02-minimal-server)
 
-這會把範例複製到你自己的 GitHub 帳號並部署到你的 Cloudflare。部署後的伺服器沒有登入保護，任何人拿到網址都能呼叫，請先讀第 02 章的說明。範例部署並連到 Claude 已實測成功；按鈕的逐步畫面尚未記錄。
+這會把範例複製到你自己的 GitHub 帳號並部署到你的 Cloudflare。部署後的伺服器沒有登入保護，任何人拿到網址都能呼叫，請先讀第 02 章的說明。作者已用這個按鈕部署並連到 Claude，實測成功；逐步畫面尚未記錄。
 
 ## 內容原則
 
