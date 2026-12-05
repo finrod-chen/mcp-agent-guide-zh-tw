@@ -16,8 +16,8 @@ MCP（Model Context Protocol）相關的教學大多是英文或簡體中文。�
 
 | 章 | 主題 | 狀態 |
 |----|------|------|
-| 01 | 什麼是 MCP：一頁看懂 | 規劃中 |
-| 02 | 用 Cloudflare Workers 架一個最小 MCP 伺服器 | 規劃中 |
+| 01 | [什麼是 MCP：一頁看懂](docs/01-what-is-mcp.md) | 已完成 |
+| 02 | [用 Cloudflare Workers 架一個最小 MCP 伺服器](docs/02-minimal-mcp-server.md) | 草稿（本機已實測，部署待驗證） |
 | 03 | 把 MCP 連接器加到 Claude | 規劃中 |
 | 04 | n8n 搭配 Claude 的自動化範例 | 規劃中 |
 | 05 | 連接器的權限與金鑰安全 | 規劃中 |
