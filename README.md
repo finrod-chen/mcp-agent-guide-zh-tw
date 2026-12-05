@@ -22,6 +22,12 @@ MCP（Model Context Protocol）相關的教學大多是英文或簡體中文。�
 | 04 | n8n 搭配 Claude 的自動化範例 | 規劃中 |
 | 05 | 連接器的權限與金鑰安全 | 規劃中 |
 
+### 一鍵部署第 02 章範例
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/finrod-chen/mcp-agent-guide-zh-tw/tree/main/examples/ch02-minimal-server)
+
+這會把範例複製到你自己的 GitHub 帳號並部署到你的 Cloudflare。部署後的伺服器沒有登入保護，任何人拿到網址都能呼叫，請先讀第 02 章的說明。按鈕尚未實測。
+
 ## 內容原則
 
 - 範例來自作者自己的實作，並已移除個人與公司資訊。

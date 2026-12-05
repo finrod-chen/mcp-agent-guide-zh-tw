@@ -6,7 +6,7 @@
 > |------|------|
 > | 取得範本、安裝、型別檢查 | 已實測（Claude 在雲端環境執行，Node.js 22） |
 > | 本機啟動，並用 curl 測試 `initialize`、`tools/list`、`tools/call` | 已實測 |
-> | 部署到 Cloudflare（`wrangler login`、`npm run deploy`） | **尚未實測**，依官方文件整理，待作者驗證 |
+> | 一鍵部署按鈕、或用指令部署（`wrangler login`、`npm run deploy`） | **尚未實測**，依官方文件整理，待作者驗證 |
 > | 連到 Claude | 留待第 03 章 |
 >
 > 驗證狀態會隨作者實測更新。
@@ -196,6 +196,25 @@ curl -s -X POST http://localhost:8788/mcp $H -d '{"jsonrpc":"2.0","id":5,"method
 
 > 這一步我沒有實測，因為需要登入 Cloudflare 帳號。以下依官方文件的方向整理，請以實際畫面為準，作者驗證後會更新本節。
 
+### 方法 A：一鍵部署按鈕
+
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/finrod-chen/mcp-agent-guide-zh-tw/tree/main/examples/ch02-minimal-server)
+
+按下按鈕後，依官方文件的說明，流程是這樣[^3]：
+
+1. Cloudflare 會把這個範例複製到**你自己的** GitHub 帳號。
+2. 你在一個頁面裡設定專案名稱和 Worker 名稱。
+3. Cloudflare 用 Workers Builds 建置並部署。
+
+注意事項：
+
+- 按鈕需要範例位在公開的 GitHub 儲存庫，並且是獨立完整的子資料夾[^3]。本章的範例資料夾符合這兩點。
+- 你需要有 Cloudflare 帳號，並同意它存取你的 GitHub。請在授權畫面確認它要求的權限。
+- 範例資料夾要先合併到 `main` 之後，按鈕才找得到檔案。
+- 這個按鈕我尚未實際點過，流程以官方文件為準。
+
+### 方法 B：用指令部署
+
 ```bash
 npx wrangler login
 npm run deploy
@@ -227,3 +246,4 @@ npm run deploy
 
 [^1]: Cloudflare 官方文件，Build a Remote MCP server，https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server/
 [^2]: Cloudflare 官方文件，Build a Remote MCP server（舊版路徑），https://developers.cloudflare.com/agents/guides/build-mcp-server
+[^3]: Cloudflare 官方文件，Deploy to Cloudflare buttons，https://developers.cloudflare.com/workers/platform/deploy-buttons/
