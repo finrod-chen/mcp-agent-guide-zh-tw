@@ -20,7 +20,7 @@ MCP（Model Context Protocol）相關的教學大多是英文或簡體中文。�
 | 02 | [用 Cloudflare Workers 架一個最小 MCP 伺服器](docs/02-minimal-mcp-server.md) | 主要流程已驗證（本機、部署、連到 Claude） |
 | 03 | [把 MCP 連接器加到 Claude](docs/03-add-to-claude.md) | 草稿（手機 App 流程已實測） |
 | 04 | [讓 Claude 透過 n8n 連接器建立自動化流程](docs/04-claude-builds-n8n-workflow.md) | 草稿（建流程與測試已實測） |
-| 05 | 連接器的權限與金鑰安全 | 規劃中 |
+| 05 | [連接器的權限與金鑰安全：初學者檢查清單](docs/05-permissions-and-secrets.md) | 草稿（整理自官方文件，未經資安專家審閱） |
 
 ### 一鍵部署第 02 章範例
 

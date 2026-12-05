@@ -38,6 +38,8 @@ https://<你的 Worker 名稱>.<你的帳號子網域>.workers.dev/mcp
 
 **設定 → 連接器 → 新增自訂連接器**
 
+> Claude 官方說明頁寫的路徑是 Customize > Connectors，再選新增自訂連接器[^2]。選單名稱會隨 Claude 的版本與平台（手機、網頁、電腦）不同，請以你畫面上的為準。
+
 畫面是一個「新增自訂連接器」的表單，有兩個欄位：
 
 | 欄位 | 說明 | 作者填的內容 |
@@ -105,3 +107,4 @@ Claude（Host）→ 連接器（Client）→ 你的 Worker（Server）→ 工具
 ## 參考來源
 
 [^1]: Cloudflare 官方文件，Build a Remote MCP server，https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server/
+[^2]: Claude 說明中心，Get started with custom connectors using remote MCP，https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp.md
