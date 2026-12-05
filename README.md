@@ -1,3 +1,5 @@
+**繁體中文** | [English](README.en.md)
+
 # MCP 與 AI Agent 實作指南（繁體中文）
 
 給想動手做 AI Agent 的繁體中文讀者：用實際做過的案例，說明什麼是 MCP、怎麼架一個最小的 MCP 伺服器、怎麼和 n8n、Claude 搭配，以及要注意哪些安全問題。

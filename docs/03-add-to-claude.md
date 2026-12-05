@@ -1,5 +1,7 @@
 # 第 03 章　把 MCP 連接器加到 Claude
 
+**繁體中文** | [English](en/03-add-to-claude.md)
+
 > **驗證狀態：手機 App 流程已實測**
 >
 > | 項目 | 狀態 |

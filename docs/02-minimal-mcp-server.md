@@ -1,5 +1,7 @@
 # 第 02 章　用 Cloudflare Workers 架一個最小 MCP 伺服器
 
+**繁體中文** | [English](en/02-minimal-mcp-server.md)
+
 > **驗證狀態：主要流程已驗證**
 >
 > | 步驟 | 狀態 |
@@ -229,8 +231,6 @@ curl -s -X POST http://localhost:8788/mcp $H -d '{"jsonrpc":"2.0","id":5,"method
 
 ### 進階常見問題
 
-| 狀況 | 可能原因與處理 |
-|------|----------------|
 | 狀況 | 可能原因與處理 |
 |------|----------------|
 | `npm create cloudflare` 下載範本失敗 | 網路限制。改用 A-1 的 git 備用做法。 |

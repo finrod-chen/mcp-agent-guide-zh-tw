@@ -1,5 +1,7 @@
 # 第 04 章　讓 Claude 透過 n8n 連接器建立自動化流程
 
+**繁體中文** | [English](en/04-claude-builds-n8n-workflow.md)
+
 > **驗證狀態：核心流程已實測**
 >
 > | 項目 | 狀態 |
